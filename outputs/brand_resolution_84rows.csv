@@ -1,0 +1,85 @@
+Mfg_Part_Num,Part_Desc,resolved_brand,brand_source,mpn_prefix_family
+KDFM404KPS,KDFM404KPS Dishwasher SS,UNRESOLVED,UNRESOLVED,KDFM
+PDSH4816AF,PDSH4816AF Dishwasher SS - Display Only,UNRESOLVED,UNRESOLVED,PDSH
+PDT715SYVFS,PDT715SYVFS Ge Dishwasher SS,GE,explicit_text,PDT
+LDPH5554D,LDPH5554D LG Dishwasher BSS,LG,explicit_text,LDPH
+WDTS7024RZ,WDTS7024RZ Dishwasher SS - Display Only,UNRESOLVED,UNRESOLVED,WDTS
+PDD415PYYFS,PDD415PYYFS GE Dishwasher SS,GE,explicit_text,PDD
+KDTS424SBE,KDTS424SBE Kitchen Aid Dishwasher Bk,KitchenAid,explicit_text,KDTS
+KDTS324SPS,KDTS324SPS Kitchen Aid Dishwasher SS,KitchenAid,explicit_text,KDTS
+KDPS624SJP,KDPS624SJP Dishwasher Juniper - Display Only,UNRESOLVED,UNRESOLVED,KDPS
+KDTS624SBE,KDTS624SBE Dishwasher BO Display Only,KitchenAid,inferred_from_prefix_sibling,KDTS
+DF7004WE,DF7004WE Speed Queen Elect Dryer Wh,Speed Queen,explicit_text,DF
+DR7004BE,DR7004BE SQ Elect Dryer Bk,Speed Queen,explicit_text,DR
+DV2000WE,DV2000WE SQ Elect Dryer Wh,Speed Queen,explicit_text,DV
+DC5004WE,DC5004WE SQ Elect Dryer Wh,Speed Queen,explicit_text,DC
+DC5004BE,DC5004BE SQ Elect Dryer Bk,Speed Queen,explicit_text,DC
+WKE100HWA,WKE100HWA LG Laundry Center Wh - Display,LG,explicit_text,WKE
+FF7011WN,FF7011WN Speed Queen Washer Wh,Speed Queen,explicit_text,FF
+PTD70GBPTDG,PTD70GBPTDG GE Gas Dryer DG,GE,explicit_text,PTD
+PTD70GBSTWS,PTD70GBSTWS GE Gas Dryer Wh,GE,explicit_text,PTD
+DR5004WG,DR5004WG SQ Gas Dryer Wh,Speed Queen,explicit_text,DR
+DR7004BG,DR7004BG SQ Gas Dryer Bk,Speed Queen,explicit_text,DR
+DR7004WG,DR7004WG SQ Gas Dryer Wh,Speed Queen,explicit_text,DR
+DV2000WG,DV2000WG SQ Gas Dryer Wh,Speed Queen,explicit_text,DV
+DC5004WG,DC5004WG SQ Gas Dryer Wh,Speed Queen,explicit_text,DC
+DC5004BG,DC5004BG SQ Gas Dryer Bk,Speed Queen,explicit_text,DC
+PTW705BSTWS,PTW705BSTWS GE Washer Wh,GE,explicit_text,PTW
+MVWP586GW,MVWP586GW Washer Wh - Display,UNRESOLVED,UNRESOLVED,MVWP
+TV2000WN,TV2000WN SQ Elect Washer,Speed Queen,explicit_text,TV
+TC5003BN,TC5003BN SQ Washer Bk,Speed Queen,explicit_text,TC
+TR7006WN,TR7006WN Speed Queen Washer Wh,Speed Queen,explicit_text,TR
+TR7006BN,TR7006BN Speed Queen Washer Bk,Speed Queen,explicit_text,TR
+TR5006WN,TR5006WN Speed Queen Washer Wh,Speed Queen,explicit_text,TR
+XOU2470BCGS,XOU2470BCGS Tall Beverage Center SS,UNRESOLVED,UNRESOLVED,XOU
+XOU24BCGSR,XOU24BCGSR Beverage Center SS,UNRESOLVED,UNRESOLVED,XOU
+XOU24WDZGBR,XOU24WDZGBR Beverage Center Bk,UNRESOLVED,UNRESOLVED,XOU
+C7CDAAS3PD3,C7CDAAS3PD3 Café Drip Coffee Maker MB,Café,explicit_text,C
+C7CDAAS4PW3,C7CDAAS4PW3 Café Drip Coffee Maker MW,Café,explicit_text,C
+C7CDABS2RS3,C7CDABS2RS3 Cafe Coffee Maker,Café,explicit_text,C
+C7CDABS3RD3,C7CDABS3RD3 Café Coffee Maker MB,Café,explicit_text,C
+C7CDABS4RW3,C7CDABS4RW3 Café Coffee Maker MW,Café,explicit_text,C
+C7CEBBS2RS3,C7CEBBS2RS3 Cafe Auto Espresso Machine SS,Café,explicit_text,C
+C7CEBBS4RW3,C7CEBBS4RW3 Café Auto Espresso Machine Wh,Café,explicit_text,C
+C7CESAS2RS3,C7CESAS2RS3 Café Espresso SS,Café,explicit_text,C
+C7CESAS3RD3,C7CESAS3RD3 Café Espresso Machine MB,Café,explicit_text,C
+C7CESAS4RW3,C7CESAS4RW3 Cafe Espresso Wh,Café,explicit_text,C
+WOSP30100SS,WOSP30100SS Beko Wall Oven SS,Beko,explicit_text,WOSP
+MSER2090S,MSER2090S LG Microwave SS,LG,explicit_text,MSER
+GCST16S1WSS,GCST16S1WSS GE Microwave SS,GE,explicit_text,GCST
+PCWK15C1WSS,PCWK15C1WSS GE Microwave,GE,explicit_text,PCWK
+SMC2266KS,SMC2266KS Microwave SS Display Only,UNRESOLVED,UNRESOLVED,SMC
+SMD2479JS,SMD2479JS Microwave Drawer SS Display Only,UNRESOLVED,UNRESOLVED,SMD
+PEP9030DTBB,"PEP9030DTBB 30"" GE Cooktop Bk",GE,explicit_text,PEP
+CES700P3MD1,"CES700P3MD1 Cafe 30"" Range Bk - Display",Café,explicit_text,CES
+PS960YPFS,"PS960YPFS 30"" GE Electric Range SS - Display Only",GE,explicit_text,PS
+PB900YVFS,"PB900YVFS Elect 30"" Range SS",UNRESOLVED,UNRESOLVED,PB
+PCFE3080AF,"PCFE3080AF 30"" Elect Range SS - Display Only",UNRESOLVED,UNRESOLVED,PCFE
+SLER30524SS,"SLER30524SS 30"" Elect Range SS",UNRESOLVED,UNRESOLVED,SLER
+LSEL6333ZE,"LSEL6333ZE LG 30"" Elec Range BS-Display Only",LG,explicit_text,LSEL
+KSES530SBE,"KSES530SBE 30"" Elect Range BO Display Only",UNRESOLVED,UNRESOLVED,KSES
+GCFG3661AF,"GCFG3661AF 36"" Frigidaire Gas Range SS",Frigidaire,explicit_text,GCFG
+WSGS7530RZ,"WSGS7530RZ 30"" Gas Range SS - Display Only",UNRESOLVED,UNRESOLVED,WSGS
+CHP90301TBB,CHP90301TBB Café Cooktop Bk,Café,explicit_text,CHP
+CVM517P3RD1,CVM517P3RD1 Cafe Microwave Bk - Display,Café,explicit_text,CVM
+PMOS1980AF,PMOS1980AF OTR Microwave SS - Display Only,UNRESOLVED,UNRESOLVED,PMOS
+WMMS3330RZ,WMMS3330RZ OTR Mocrowave SS - Display Only,UNRESOLVED,UNRESOLVED,WMMS
+KMMF530PBE,KMMF530PBE OTR Microwave BO Display Only,UNRESOLVED,UNRESOLVED,KMMF
+JXGRILL1,JXGRILL1 GE Range Grill,GE,explicit_text,JXGRILL
+C9TMA2S3PD3,C9TMA2S3PD3 Café Toaster MB,Café,explicit_text,C
+C9TMA2S4PW3,C9TMA2S4PW3 Café Toaster MW,Café,explicit_text,C
+C90AAAS2RS3,C90AAAS2RS3 Cafe Toast Oven SS,Café,explicit_text,C
+C9TMA2SP2PS3,C9TMA2S2PS3 Cafe Toaster SS,Café,explicit_text,C
+GDE21EMKES,GDE21EMKES GE 21CF Fridge SL Display Only,GE,explicit_text,GDE
+FCM16SLWW,FCM16SLWW 16CF GE Freezer Chest MH,GE,explicit_text,FCM
+GNE27JYMFS,GNE27JYMFS GE Fridge SS,GE,explicit_text,GNE
+CVE28DP3ND1,CVE28DP3ND1 Cafe Fridge Bk,Café,explicit_text,CVE
+GNE25JMKES,GNE25JMKES GE Fridge Slate - Display,GE,explicit_text,GNE
+PRFS2883AF,"PRFS2883AF 36"" Fridge SS - Display Only",UNRESOLVED,UNRESOLVED,PRFS
+PAD28BYTFS,PAD28BYTFS GE Fridge SS,GE,explicit_text,PAD
+PGE29BYTFS,PGE29BYTFS GE Fridge SS,GE,explicit_text,PGE
+ERFD19CGCS,ERFD19CGCS Element Fridge SS,Element,explicit_text,ERFD
+LT18S2100W,LT18S2100W LG Fridge Wh,LG,explicit_text,LT
+LT18S2100SS,LT18S2100S 18CF LG Fridge SS,LG,explicit_text,LT
+EUF17CDBW,EUF17CDBW Element 17CF Freezer - Upright,Element,explicit_text,EUF
+EUF21CDBW,EUF21CDBW Element 21CF Freezer - Upright,Element,explicit_text,EUF

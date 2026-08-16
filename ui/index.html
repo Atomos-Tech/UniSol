@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UniSol QA Workbench — Appliance Product Data Enrichment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" class="workbench-layout">
+    <!-- Top Global Telemetry Header -->
+    <header class="top-nav">
+      <div class="nav-brand">
+        <div class="brand-badge">
+          <span class="brand-mark"></span>
+          <span class="brand-title">UNISOL</span>
+        </div>
+        <div class="brand-divider"></div>
+        <div class="brand-subtitle">
+          <span class="sub-title">QA WORKBENCH</span>
+          <span class="sub-scope">APPLIANCES (84 ROWS)</span>
+        </div>
+      </div>
+
+      <!-- Telemetry Stats Bar -->
+      <div class="telemetry-bar">
+        <div class="stat-pill" title="Total processed rows in verified scope">
+          <span class="stat-label">TOTAL ROWS</span>
+          <span class="stat-val" id="statTotalRows">84</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-pill conf-high" title="High confidence: Verified schema & explicit brand">
+          <span class="stat-dot dot-high"></span>
+          <span class="stat-label">HIGH</span>
+          <span class="stat-val" id="statHighCount">5</span>
+        </div>
+        <div class="stat-pill conf-med" title="Medium confidence: Real data, inferred schema">
+          <span class="stat-dot dot-med"></span>
+          <span class="stat-label">MEDIUM</span>
+          <span class="stat-val" id="statMedCount">59</span>
+        </div>
+        <div class="stat-pill conf-low" title="Low confidence: Requires human verification">
+          <span class="stat-dot dot-low"></span>
+          <span class="stat-label">LOW / REVIEW</span>
+          <span class="stat-val" id="statLowCount">20</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-pill" title="Traceability: 100% of enriched fields have verified source URLs">
+          <span class="stat-label">SOURCE TRACEABILITY</span>
+          <span class="stat-val color-teal">100.0%</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-pill" title="Target Schema Column Count">
+          <span class="stat-label">SCHEMA</span>
+          <span class="stat-val">252 COLS</span>
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="nav-actions">
+        <button id="btnShortcuts" class="btn btn-ghost" title="Keyboard Shortcuts (?)">
+          <kbd>?</kbd>
+        </button>
+        <button id="btnExportCSV" class="btn btn-primary" title="Export final deliverable CSV">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Export 252-Col CSV</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Workspace Split-View -->
+    <div class="workspace-body">
+      <!-- LEFT DIRECTORY PANEL -->
+      <aside class="directory-panel">
+        <div class="directory-header">
+          <!-- Search Bar -->
+          <div class="search-box">
+            <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="searchInput" placeholder="Search MPN, description, brand... (Press /)" autocomplete="off" spellcheck="false">
+            <button id="searchClear" class="search-clear hidden" title="Clear search">&times;</button>
+          </div>
+
+          <!-- Quick Filters Bar -->
+          <div class="filter-group">
+            <div class="filter-pills" id="confidenceFilters">
+              <button class="pill active" data-filter="all">All <span class="pill-count" id="countAll">84</span></button>
+              <button class="pill pill-high" data-filter="High">High <span class="pill-count" id="countHigh">5</span></button>
+              <button class="pill pill-med" data-filter="Medium">Med <span class="pill-count" id="countMed">59</span></button>
+              <button class="pill pill-low" data-filter="Low">Low <span class="pill-count" id="countLow">20</span></button>
+            </div>
+            
+            <div class="sub-filter-row">
+              <select id="categoryFilter" class="select-control" title="Filter by Sub-Category">
+                <option value="all">All Sub-Categories (17)</option>
+              </select>
+              <select id="statusFilter" class="select-control" title="Filter by Sourcing Status">
+                <option value="all">All Sourcing Statuses</option>
+                <option value="FOUND">FOUND (Enriched)</option>
+                <option value="SKIPPED_UNRESOLVED_BRAND">SKIPPED (Unresolved)</option>
+                <option value="MANUALLY_RETROFIT_FOR_VALIDATION">RETROFIT (Validation)</option>
+                <option value="FLAGGED">Data Quality Flags</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scrollable List of 84 Rows -->
+        <div class="directory-list-container">
+          <div class="directory-status-bar">
+            <span id="filteredCountText">Showing 84 of 84 rows</span>
+            <span class="nav-hint"><kbd>↑</kbd> <kbd>↓</kbd> / <kbd>j</kbd> <kbd>k</kbd> navigate</span>
+          </div>
+          <div class="row-list" id="rowList" role="listbox" tabindex="0" aria-label="Appliance Catalogue Rows">
+            <!-- Rendered by JavaScript -->
+          </div>
+        </div>
+      </aside>
+
+      <!-- RIGHT DETAIL & AUDIT PANEL -->
+      <main class="audit-panel" id="auditPanel">
+        <!-- Hero Header: Active Product Identity & Taxonomy -->
+        <section class="audit-hero" id="auditHero">
+          <div class="hero-top-row">
+            <div class="hero-title-group">
+              <div class="hero-mpn-row">
+                <h1 class="hero-mpn" id="heroMPN">PDT715SYVFS</h1>
+                <span class="hero-brand" id="heroBrand">GE Profile®</span>
+                <span class="hero-subcat-badge" id="heroSubcat">Dishwasher</span>
+              </div>
+              <p class="hero-raw-desc" id="heroRawDesc" title="Original raw catalogue Part_Desc string">
+                PDT715SYVFS Ge Dishwasher SS
+              </p>
+            </div>
+
+            <!-- Dynamic Confidence Status Pill -->
+            <div class="hero-status-group">
+              <div class="confidence-badge" id="heroConfBadge">
+                <span class="conf-badge-dot"></span>
+                <div class="conf-badge-text">
+                  <span class="conf-badge-tier" id="heroConfTier">HIGH CONFIDENCE</span>
+                  <span class="conf-badge-sub" id="heroConfSub">Verified Schema & Explicit Brand</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dual-Hierarchy Taxonomy Visualizer -->
+          <div class="taxonomy-strip">
+            <div class="taxo-col">
+              <span class="taxo-title">INTERNAL TAXONOMY (Dept / Class / Fine)</span>
+              <div class="taxo-path" id="heroTaxoInternal">
+                <span class="taxo-node">Appliances</span>
+                <span class="taxo-sep">&gt;</span>
+                <span class="taxo-node">Large Appliances</span>
+                <span class="taxo-sep">&gt;</span>
+                <span class="taxo-node highlight">Dishwashers</span>
+              </div>
+            </div>
+            <div class="taxo-divider"></div>
+            <div class="taxo-col">
+              <span class="taxo-title">UNILOG CLASSPATH (E-Commerce Tree)</span>
+              <div class="taxo-path classpath-path" id="heroTaxoClasspath">
+                <span class="taxo-node">Appliances &amp; Consumer Electronics</span>
+                <span class="taxo-sep">&gt;</span>
+                <span class="taxo-node">Kitchen Appliances</span>
+                <span class="taxo-sep">&gt;</span>
+                <span class="taxo-node highlight">Built-In Dishwashers</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 1: Signature Element — "The Transformation Resolver" -->
+        <section class="panel-section" id="sectionResolver">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <span class="section-num">01</span>
+              <h2 class="section-title">The Transformation Resolver</h2>
+              <span class="section-tag">Lexical Token Resolution</span>
+            </div>
+            <div class="section-meta-info">
+              <span class="meta-label">Brand Source:</span>
+              <span class="meta-val font-mono" id="resolverBrandSource">explicit_text</span>
+            </div>
+          </div>
+
+          <div class="resolver-canvas">
+            <div class="resolver-step">
+              <div class="step-label">RAW INPUT PARSING</div>
+              <div class="token-flow" id="rawTokenFlow">
+                <!-- Tokens generated dynamically -->
+              </div>
+            </div>
+            <div class="resolver-arrow">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </div>
+            <div class="resolver-step">
+              <div class="step-label">STRUCTURED ASSIGNMENTS</div>
+              <div class="mapped-tags" id="mappedTokenTags">
+                <!-- Output mappings generated dynamically -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Raw Input Metadata Ledger -->
+          <div class="raw-ledger-grid">
+            <div class="ledger-cell"><span class="lbl">E1_Brand:</span> <span class="val font-mono" id="ledgerE1">-- Unbranded --</span></div>
+            <div class="ledger-cell"><span class="lbl">Unilog_Brand:</span> <span class="val font-mono" id="ledgerUnilog">-- No Unilog Brand --</span></div>
+            <div class="ledger-cell"><span class="lbl">DIB_Brand:</span> <span class="val font-mono" id="ledgerDIB">-- No DIB Brand --</span></div>
+            <div class="ledger-cell"><span class="lbl">Part_Manuf:</span> <span class="val font-mono" id="ledgerManuf">Appliance Dealers Cooperative (APPDE)</span></div>
+          </div>
+        </section>
+
+        <!-- SECTION 2: Sourced Spec Sheet & Attribute Table -->
+        <section class="panel-section" id="sectionSpecs">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <span class="section-num">02</span>
+              <h2 class="section-title">Sourced Spec Sheet &amp; Attribute Schema</h2>
+              <span class="section-tag" id="attrSchemaConfidenceBadge">Verified 15-Slot Schema</span>
+            </div>
+            <div class="section-actions">
+              <div class="source-link-pill" id="sourceLinkWrap">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                <a href="#" target="_blank" rel="noopener noreferrer" id="sourceLinkAnchor" class="source-link">Manufacturer Source Page</a>
+              </div>
+              <span class="attr-count-pill" id="attrCountBadge">6 of 15 Populated</span>
+            </div>
+          </div>
+
+          <!-- Spec Sheet Table -->
+          <div class="table-container">
+            <table class="data-table" id="attrTable">
+              <thead>
+                <tr>
+                  <th class="col-slot">Slot</th>
+                  <th class="col-label">Attribute Label</th>
+                  <th class="col-val">Value</th>
+                  <th class="col-uom">UOM</th>
+                  <th class="col-provenance">Sourcing Provenance &amp; Verification</th>
+                </tr>
+              </thead>
+              <tbody id="attrTableBody">
+                <!-- Rendered dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- SECTION 3: Generated 5 Descriptions Audit -->
+        <section class="panel-section" id="sectionDescriptions">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <span class="section-num">03</span>
+              <h2 class="section-title">Generated Description Audit (5 Formats)</h2>
+              <span class="section-tag">Calibrated on Ground-Truth Patterns</span>
+            </div>
+            <div class="desc-compliance-legend">
+              <span class="legend-item"><span class="legend-dot compliant"></span> Within Target Range</span>
+              <span class="legend-item"><span class="legend-dot warning"></span> Sparse / Discretionary</span>
+            </div>
+          </div>
+
+          <div class="desc-cards-grid" id="descCardsContainer">
+            <!-- 5 Description Cards Generated Dynamically -->
+          </div>
+        </section>
+
+        <!-- SECTION 4: Review Worklist & Signals Panel -->
+        <section class="panel-section" id="sectionReview">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <span class="section-num">04</span>
+              <h2 class="section-title">Review Worklist &amp; Confidence Telemetry</h2>
+              <span class="section-tag" id="reviewCountTag">1 Reason Logged</span>
+            </div>
+          </div>
+
+          <div class="review-box" id="reviewBox">
+            <!-- Rendered dynamically -->
+          </div>
+        </section>
+
+        <!-- SECTION 5: Full 252-Column Raw Schema Inspector -->
+        <section class="panel-section" id="sectionRawColumns">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <span class="section-num">05</span>
+              <h2 class="section-title">Raw Delivery Schema Inspector (252 Columns)</h2>
+              <span class="section-tag" id="rawColumnsFillTag">32 Filled / 220 Blank</span>
+            </div>
+            <div class="schema-search-bar">
+              <input type="text" id="schemaColumnSearch" placeholder="Filter columns..." class="input-inline">
+              <div class="btn-group-sm">
+                <button class="btn-sm active" data-schemaval="all">All (254)</button>
+                <button class="btn-sm" data-schemaval="filled">Filled Only</button>
+                <button class="btn-sm" data-schemaval="blank">Blank Only</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="raw-columns-table-container">
+            <table class="data-table raw-schema-table" id="rawSchemaTable">
+              <thead>
+                <tr>
+                  <th style="width: 60px;">Index</th>
+                  <th style="width: 260px;">Target Column Header</th>
+                  <th>Delivered Value</th>
+                  <th style="width: 90px;">Status</th>
+                </tr>
+              </thead>
+              <tbody id="rawSchemaTableBody">
+                <!-- Rendered dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Keyboard Shortcuts Modal -->
+  <div class="modal-overlay hidden" id="modalShortcuts">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Keyboard Navigation &amp; Shortcuts</h3>
+        <button class="modal-close" id="modalClose">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="shortcut-row"><span class="shortcut-key"><kbd>j</kbd> or <kbd>↓</kbd></span> <span class="shortcut-desc">Next catalogue row</span></div>
+        <div class="shortcut-row"><span class="shortcut-key"><kbd>k</kbd> or <kbd>↑</kbd></span> <span class="shortcut-desc">Previous catalogue row</span></div>
+        <div class="shortcut-row"><span class="shortcut-key"><kbd>/</kbd></span> <span class="shortcut-desc">Focus search box</span></div>
+        <div class="shortcut-row"><span class="shortcut-key"><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd></span> <span class="shortcut-desc">Filter by All / High / Med / Low</span></div>
+        <div class="shortcut-row"><span class="shortcut-key"><kbd>Esc</kbd></span> <span class="shortcut-desc">Clear search / Close modal</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast" id="toast">Copied to clipboard</div>
+
+  <!-- Data Layer Bundle -->
+  <script src="data.js"></script>
+  <!-- Main Application Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
