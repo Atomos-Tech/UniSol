@@ -2,6 +2,9 @@
 
 **Unihack Competition Submission** | Team: UniSol
 
+🔗 **Live QA Workbench**: [https://unisol-opal.vercel.app](https://unisol-opal.vercel.app)
+📁 **GitHub Repository**: [https://github.com/Atomos-Tech/UniSol](https://github.com/Atomos-Tech/UniSol)
+
 ---
 
 ## What Was Built
