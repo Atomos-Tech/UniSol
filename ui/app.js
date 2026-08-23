@@ -269,7 +269,7 @@
   // 1. Audit Hero
   function renderAuditHero(row) {
     dom.heroMPN.textContent = row.mpn;
-    dom.heroBrand.textContent = row.brand_name_output || (row.resolved_brand ? row.resolved_brand + '®' : 'Brand Unresolved');
+    dom.heroBrand.textContent = row.brand_name_output || (row.resolved_brand && row.resolved_brand !== 'UNRESOLVED' ? row.resolved_brand + '®' : 'Brand Unresolved');
     dom.heroSubcat.textContent = row.sub_category || 'Appliance';
     dom.heroRawDesc.textContent = row.part_desc;
 
