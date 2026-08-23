@@ -336,7 +336,7 @@
 
     // Mapped Structured Tags
     const mapped = [
-      { label: 'Brand', val: row.brand_name_output || (row.resolved_brand ? row.resolved_brand + '®' : 'UNRESOLVED'), kindClass: row.resolved_brand !== 'UNRESOLVED' ? 'kind-brand' : 'kind-flag' },
+      { label: 'Brand', val: row.brand_name_output || (row.resolved_brand && row.resolved_brand !== 'UNRESOLVED' ? row.resolved_brand + '\u00AE' : 'UNRESOLVED'), kindClass: row.resolved_brand !== 'UNRESOLVED' ? 'kind-brand' : 'kind-flag' },
       { label: 'Product Name', val: row.product_name || row.sub_category || 'Appliance', kindClass: 'kind-cat' },
       { label: 'Category', val: row.sub_category || 'Appliances', kindClass: 'kind-cat' },
       { label: 'Sourcing Status', val: row.enrichment_status, kindClass: row.enrichment_status === 'FOUND' ? 'kind-brand' : 'kind-flag' }

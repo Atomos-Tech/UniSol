@@ -952,11 +952,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 11,
-      "filled_columns_count": 52,
+      "filled_columns_count": 53,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.townappliance.com/products/frigidaire-pdsh4816af-built-in-dishwasher",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.townappliance.com/products/frigidaire-pdsh4816af-built-in-dishwasher",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -1405,11 +1405,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 9,
-      "filled_columns_count": 49,
+      "filled_columns_count": 50,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.geappliances.com/appliance/GE-Profile-Dishwasher-PDT715SYVFS",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.geappliances.com/appliance/GE-Profile-Dishwasher-PDT715SYVFS",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -1858,11 +1858,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 6,
-      "filled_columns_count": 43,
+      "filled_columns_count": 44,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.lg.com/us/dishwashers/lg-LDPH5554D-top-control-dishwasher",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.lg.com/us/dishwashers/lg-LDPH5554D-top-control-dishwasher",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -2314,11 +2314,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 11,
-      "filled_columns_count": 52,
+      "filled_columns_count": 53,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.townappliance.com/products/whirlpool-wdts7024rz-built-in-dishwasher",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.townappliance.com/products/whirlpool-wdts7024rz-built-in-dishwasher",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -2767,11 +2767,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 41,
+      "filled_columns_count": 42,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.geappliances.com/appliance/GE-Profile-Dishwasher-PDD415PYYFS",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.geappliances.com/appliance/GE-Profile-Dishwasher-PDD415PYYFS",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -3220,11 +3220,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 8,
-      "filled_columns_count": 45,
+      "filled_columns_count": 46,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.kitchenaid.com/dishwashers/top-control-dishwashers/p.kdts424sbe.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.kitchenaid.com/dishwashers/top-control-dishwashers/p.kdts424sbe.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -3673,11 +3673,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 7,
-      "filled_columns_count": 44,
+      "filled_columns_count": 45,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.kitchenaid.com/dishwashers/top-control-dishwashers/p.kdts324sps.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.kitchenaid.com/dishwashers/top-control-dishwashers/p.kdts324sps.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -4581,11 +4581,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 40,
+      "filled_columns_count": 41,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.kitchenaid.com/dishwashers/top-control-dishwashers/p.kdts624sbe.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.kitchenaid.com/dishwashers/top-control-dishwashers/p.kdts624sbe.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -5027,11 +5027,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 6,
-      "filled_columns_count": 44,
+      "filled_columns_count": 45,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.speedqueen.com/laundry/dryers/electric/DF7004WE",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.speedqueen.com/laundry/dryers/electric/DF7004WE",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -5473,11 +5473,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 5,
-      "filled_columns_count": 43,
+      "filled_columns_count": 44,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.speedqueen.com/laundry/dryers/electric/DR7004BE",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.speedqueen.com/laundry/dryers/electric/DR7004BE",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -5919,11 +5919,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 41,
+      "filled_columns_count": 42,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.speedqueen.com/laundry/dryers/electric/DV2000WE",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.speedqueen.com/laundry/dryers/electric/DV2000WE",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -6365,11 +6365,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 5,
-      "filled_columns_count": 43,
+      "filled_columns_count": 44,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.speedqueen.com/laundry/dryers/electric/DC5004WE",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.speedqueen.com/laundry/dryers/electric/DC5004WE",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -6811,11 +6811,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 5,
-      "filled_columns_count": 43,
+      "filled_columns_count": 44,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.speedqueen.com/laundry/dryers/electric/DC5004BE",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.speedqueen.com/laundry/dryers/electric/DC5004BE",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -7265,11 +7265,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 6,
-      "filled_columns_count": 44,
+      "filled_columns_count": 45,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.lg.com/us/washing-machines/lg-WKE100HWA-washer-dryer-combo",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.lg.com/us/washing-machines/lg-WKE100HWA-washer-dryer-combo",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -7719,11 +7719,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 7,
-      "filled_columns_count": 45,
+      "filled_columns_count": 46,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.speedqueen.com/laundry/washers/front-load/FF7011WN",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.speedqueen.com/laundry/washers/front-load/FF7011WN",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -8181,11 +8181,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 6,
-      "filled_columns_count": 45,
+      "filled_columns_count": 46,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.geappliances.com/appliance/GE-Profile-Gas-Dryer-PTD70GBPTDG",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.geappliances.com/appliance/GE-Profile-Gas-Dryer-PTD70GBPTDG",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -8643,11 +8643,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 6,
-      "filled_columns_count": 45,
+      "filled_columns_count": 46,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.geappliances.com/appliance/GE-Profile-Gas-Dryer-PTD70GBSTWS",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.geappliances.com/appliance/GE-Profile-Gas-Dryer-PTD70GBSTWS",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -9106,11 +9106,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 3,
-      "filled_columns_count": 41,
+      "filled_columns_count": 42,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.speedqueen.com/laundry/dryers/gas/DR5004WG",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.speedqueen.com/laundry/dryers/gas/DR5004WG",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -9568,11 +9568,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 43,
+      "filled_columns_count": 44,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.speedqueen.com/laundry/dryers/gas/DR7004BG",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.speedqueen.com/laundry/dryers/gas/DR7004BG",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -10030,11 +10030,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 43,
+      "filled_columns_count": 44,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.speedqueen.com/laundry/dryers/gas/DR7004WG",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.speedqueen.com/laundry/dryers/gas/DR7004WG",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -10493,11 +10493,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 3,
-      "filled_columns_count": 40,
+      "filled_columns_count": 41,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.speedqueen.com/laundry/dryers/gas/DV2000WG",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.speedqueen.com/laundry/dryers/gas/DV2000WG",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -10955,11 +10955,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 43,
+      "filled_columns_count": 44,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.speedqueen.com/laundry/dryers/gas/DC5004WG",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.speedqueen.com/laundry/dryers/gas/DC5004WG",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -11417,11 +11417,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 43,
+      "filled_columns_count": 44,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.speedqueen.com/laundry/dryers/gas/DC5004BG",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.speedqueen.com/laundry/dryers/gas/DC5004BG",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -11871,11 +11871,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 8,
-      "filled_columns_count": 46,
+      "filled_columns_count": 47,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.geappliances.com/appliance/GE-Profile-Washer-PTW705BSTWS",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.geappliances.com/appliance/GE-Profile-Washer-PTW705BSTWS",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -12780,11 +12780,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 3,
-      "filled_columns_count": 39,
+      "filled_columns_count": 40,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.speedqueen.com/laundry/washers/top-load/TV2000WN",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.speedqueen.com/laundry/washers/top-load/TV2000WN",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -13235,11 +13235,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 3,
-      "filled_columns_count": 40,
+      "filled_columns_count": 41,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.speedqueen.com/laundry/washers/top-load/TC5003BN",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.speedqueen.com/laundry/washers/top-load/TC5003BN",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -13690,11 +13690,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 3,
-      "filled_columns_count": 40,
+      "filled_columns_count": 41,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.speedqueen.com/laundry/washers/top-load/TR7006WN",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.speedqueen.com/laundry/washers/top-load/TR7006WN",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -14145,11 +14145,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 3,
-      "filled_columns_count": 40,
+      "filled_columns_count": 41,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.speedqueen.com/laundry/washers/top-load/TR7006BN",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.speedqueen.com/laundry/washers/top-load/TR7006BN",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -14600,11 +14600,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 3,
-      "filled_columns_count": 40,
+      "filled_columns_count": 41,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.speedqueen.com/laundry/washers/top-load/TR5006WN",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.speedqueen.com/laundry/washers/top-load/TR5006WN",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -16328,11 +16328,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 8,
-      "filled_columns_count": 43,
+      "filled_columns_count": 44,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/coffee-makers/drip-coffee-makers/p.specialty-drip-coffee-maker.C7CDAAS3PD3.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/coffee-makers/drip-coffee-makers/p.specialty-drip-coffee-maker.C7CDAAS3PD3.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -16742,11 +16742,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 6,
-      "filled_columns_count": 41,
+      "filled_columns_count": 42,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/coffee-makers/drip-coffee-makers/p.specialty-drip-coffee-maker.C7CDAAS4PW3.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/coffee-makers/drip-coffee-makers/p.specialty-drip-coffee-maker.C7CDAAS4PW3.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -17156,11 +17156,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 37,
+      "filled_columns_count": 38,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/coffee-makers/drip-coffee-makers/p.specialty-drip-coffee-maker.C7CDABS2RS3.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/coffee-makers/drip-coffee-makers/p.specialty-drip-coffee-maker.C7CDABS2RS3.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -17570,11 +17570,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 37,
+      "filled_columns_count": 38,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/coffee-makers/drip-coffee-makers/p.specialty-drip-coffee-maker.C7CDABS3RD3.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/coffee-makers/drip-coffee-makers/p.specialty-drip-coffee-maker.C7CDABS3RD3.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -17984,11 +17984,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 37,
+      "filled_columns_count": 38,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/coffee-makers/drip-coffee-makers/p.specialty-drip-coffee-maker.C7CDABS4RW3.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/coffee-makers/drip-coffee-makers/p.specialty-drip-coffee-maker.C7CDABS4RW3.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -18406,11 +18406,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 38,
+      "filled_columns_count": 39,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/coffee-makers/espresso-machines/p.auto-espresso-machine.C7CEBBS2RS3.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/coffee-makers/espresso-machines/p.auto-espresso-machine.C7CEBBS2RS3.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -18828,11 +18828,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 38,
+      "filled_columns_count": 39,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/coffee-makers/espresso-machines/p.auto-espresso-machine.C7CEBBS4RW3.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/coffee-makers/espresso-machines/p.auto-espresso-machine.C7CEBBS4RW3.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -19250,11 +19250,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 38,
+      "filled_columns_count": 39,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/coffee-makers/espresso-machines/p.specialty-espresso-system.C7CESAS2RS3.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/coffee-makers/espresso-machines/p.specialty-espresso-system.C7CESAS2RS3.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -19672,11 +19672,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 38,
+      "filled_columns_count": 39,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/coffee-makers/espresso-machines/p.specialty-espresso-system.C7CESAS3RD3.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/coffee-makers/espresso-machines/p.specialty-espresso-system.C7CESAS3RD3.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -20094,11 +20094,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 38,
+      "filled_columns_count": 39,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/coffee-makers/espresso-machines/p.specialty-espresso-system.C7CESAS4RW3.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/coffee-makers/espresso-machines/p.specialty-espresso-system.C7CESAS4RW3.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -20538,11 +20538,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 7,
-      "filled_columns_count": 44,
+      "filled_columns_count": 45,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.beko.com/us-en/c/wall-ovens/p/WOSP30100SS",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.beko.com/us-en/c/wall-ovens/p/WOSP30100SS",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -20984,11 +20984,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 8,
-      "filled_columns_count": 46,
+      "filled_columns_count": 47,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.lg.com/us/microwaves/lg-MSER2090S-countertop-microwave",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.lg.com/us/microwaves/lg-MSER2090S-countertop-microwave",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -21430,11 +21430,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 6,
-      "filled_columns_count": 44,
+      "filled_columns_count": 45,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.geappliances.com/appliance/GE-Countertop-Microwave-GCST16S1WSS",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.geappliances.com/appliance/GE-Countertop-Microwave-GCST16S1WSS",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -21876,11 +21876,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 5,
-      "filled_columns_count": 42,
+      "filled_columns_count": 43,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.geappliances.com/appliance/Profile-Microwave-PCWK15C1WSS",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.geappliances.com/appliance/Profile-Microwave-PCWK15C1WSS",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -23190,11 +23190,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 7,
-      "filled_columns_count": 40,
+      "filled_columns_count": 41,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.geappliances.com/appliance/GE-Profile-Cooktop-PEP9030DTBB",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.geappliances.com/appliance/GE-Profile-Cooktop-PEP9030DTBB",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -23636,11 +23636,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 9,
-      "filled_columns_count": 46,
+      "filled_columns_count": 47,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/appliance/CAFE-30-Smart-Slide-In-Front-Control-Radiant-and-Convection-Range-CES700P3MD1",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/appliance/CAFE-30-Smart-Slide-In-Front-Control-Radiant-and-Convection-Range-CES700P3MD1",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -24082,11 +24082,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 7,
-      "filled_columns_count": 44,
+      "filled_columns_count": 45,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.geappliances.com/appliance/GE-Profile-Electric-Range-PS960YPFS",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.geappliances.com/appliance/GE-Profile-Electric-Range-PS960YPFS",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -25866,11 +25866,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 10,
-      "filled_columns_count": 48,
+      "filled_columns_count": 49,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.lg.com/us/ranges/lg-LSEL6333ZE-electric-range",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.lg.com/us/ranges/lg-LSEL6333ZE-electric-range",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -26774,11 +26774,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 8,
-      "filled_columns_count": 46,
+      "filled_columns_count": 47,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.frigidaire.com/en/support/product-support/GCFG3661AF",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.frigidaire.com/en/support/product-support/GCFG3661AF",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -27658,11 +27658,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 7,
-      "filled_columns_count": 40,
+      "filled_columns_count": 41,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/cooktops/induction-cooktops/p.30-built-in-induction-cooktop.CHP90301TBB.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/cooktops/induction-cooktops/p.30-built-in-induction-cooktop.CHP90301TBB.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -28104,11 +28104,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 5,
-      "filled_columns_count": 42,
+      "filled_columns_count": 43,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/microwaves/over-the-range-microwaves/p.smart-over-the-range-microwave.CVM517P3RD1.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/microwaves/over-the-range-microwaves/p.smart-over-the-range-microwave.CVM517P3RD1.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -29832,11 +29832,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 32,
+      "filled_columns_count": 33,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.geappliances.com/appliance/GE-Range-Grill-JXGRILL1",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.geappliances.com/appliance/GE-Range-Grill-JXGRILL1",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -30254,11 +30254,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 37,
+      "filled_columns_count": 38,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/small-appliances/toasters/p.smart-toaster.C9TMA2S3PD3.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/small-appliances/toasters/p.smart-toaster.C9TMA2S3PD3.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -30676,11 +30676,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 37,
+      "filled_columns_count": 38,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/small-appliances/toasters/p.smart-toaster.C9TMA2S4PW3.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/small-appliances/toasters/p.smart-toaster.C9TMA2S4PW3.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -31098,11 +31098,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 37,
+      "filled_columns_count": 38,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/small-appliances/toaster-ovens/p.smart-countertop-oven.C90AAAS2RS3.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/small-appliances/toaster-ovens/p.smart-countertop-oven.C90AAAS2RS3.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -31520,11 +31520,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 37,
+      "filled_columns_count": 38,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/small-appliances/toasters/p.smart-toaster.C9TMA2S2PS3.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/small-appliances/toasters/p.smart-toaster.C9TMA2S2PS3.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -31974,11 +31974,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 5,
-      "filled_columns_count": 42,
+      "filled_columns_count": 43,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.geappliances.com/appliance/GE-Top-Freezer-Refrigerator-GDE21EMKES",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.geappliances.com/appliance/GE-Top-Freezer-Refrigerator-GDE21EMKES",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -32412,11 +32412,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 5,
-      "filled_columns_count": 41,
+      "filled_columns_count": 42,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.geappliances.com/appliance/GE-Chest-Freezer-FCM16SLWW",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.geappliances.com/appliance/GE-Chest-Freezer-FCM16SLWW",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -32866,11 +32866,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 9,
-      "filled_columns_count": 48,
+      "filled_columns_count": 49,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.geappliances.com/appliance/GE-French-Door-Refrigerator-GNE27JYMFS",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.geappliances.com/appliance/GE-French-Door-Refrigerator-GNE27JYMFS",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -33321,11 +33321,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 41,
+      "filled_columns_count": 42,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.cafeappliances.com/refrigerators/french-door-refrigerators/p.CVE28DP3ND1.html",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.cafeappliances.com/refrigerators/french-door-refrigerators/p.CVE28DP3ND1.html",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -33775,11 +33775,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 5,
-      "filled_columns_count": 42,
+      "filled_columns_count": 43,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.geappliances.com/appliance/GE-French-Door-Refrigerator-GNE25JMKES",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.geappliances.com/appliance/GE-French-Door-Refrigerator-GNE25JMKES",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -34683,11 +34683,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 5,
-      "filled_columns_count": 42,
+      "filled_columns_count": 43,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.geappliances.com/appliance/GE-Profile-French-Door-Refrigerator-PAD28BYTFS",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.geappliances.com/appliance/GE-Profile-French-Door-Refrigerator-PAD28BYTFS",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -35137,11 +35137,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 4,
-      "filled_columns_count": 41,
+      "filled_columns_count": 42,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.geappliances.com/appliance/GE-Profile-French-Door-Refrigerator-PGE29BYTFS",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.geappliances.com/appliance/GE-Profile-French-Door-Refrigerator-PGE29BYTFS",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -35591,11 +35591,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 8,
-      "filled_columns_count": 48,
+      "filled_columns_count": 49,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.elementelectronics.com/products/ERFD19CGCS",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.elementelectronics.com/products/ERFD19CGCS",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -36045,11 +36045,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 5,
-      "filled_columns_count": 42,
+      "filled_columns_count": 43,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.lg.com/us/refrigerators/lg-LT18S2100W-top-freezer-refrigerator",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.lg.com/us/refrigerators/lg-LT18S2100W-top-freezer-refrigerator",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -36499,11 +36499,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 5,
-      "filled_columns_count": 42,
+      "filled_columns_count": 43,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.lg.com/us/refrigerators/lg-LT18S2100S-top-freezer-refrigerator",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.lg.com/us/refrigerators/lg-LT18S2100S-top-freezer-refrigerator",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -36937,11 +36937,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 7,
-      "filled_columns_count": 43,
+      "filled_columns_count": 44,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.elementelectronics.com/products/EUF17CDBW",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.elementelectronics.com/products/EUF17CDBW",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",
@@ -37375,11 +37375,11 @@ window.UNISOL_DATA = {
         }
       ],
       "filled_attr_count": 7,
-      "filled_columns_count": 43,
+      "filled_columns_count": 44,
       "total_columns_count": 254,
       "all_columns": {
         "MFR URL": "https://www.elementelectronics.com/products/EUF21CDBW",
-        "Ref URL 1": "",
+        "Ref URL 1": "https://www.elementelectronics.com/products/EUF21CDBW",
         "Ref URL 2": "",
         "Ref URL 3": "",
         "Ref URL 4": "",

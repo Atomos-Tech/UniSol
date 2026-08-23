@@ -133,7 +133,16 @@ for idx, final_row in final_df.iterrows():
     
     # All 252+2 columns dictionary
     raw_columns = final_row.to_dict()
-    filled_columns_count = sum(1 for v in raw_columns.values() if v.strip())
+    
+    # Inject mfr_url from enrichment into MFR URL and Ref URL 1 if not already populated
+    enrichment_mfr_url = enr.get("mfr_url", "").strip()
+    if enrichment_mfr_url:
+        if not raw_columns.get("MFR URL", "").strip():
+            raw_columns["MFR URL"] = enrichment_mfr_url
+        if not raw_columns.get("Ref URL 1", "").strip():
+            raw_columns["Ref URL 1"] = enrichment_mfr_url
+    
+    filled_columns_count = sum(1 for v in raw_columns.values() if str(v).strip())
     
     row_obj = {
         "id": idx + 1,
